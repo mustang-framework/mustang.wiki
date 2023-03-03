@@ -1,1 +1,1 @@
-Welcome to the mustang wiki!
+Welcome to the Mustang Framework wiki!
