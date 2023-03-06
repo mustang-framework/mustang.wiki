@@ -1,1 +1,5 @@
-[Mustang Framework](https://github.com/mustang-framework/mustang) - A forever scalable PHP framework
+<div align="center">
+
+[Mustang Framework](https://github.com/mustang-framework/mustang) - a forever scalable PHP framework
+
+</div>
