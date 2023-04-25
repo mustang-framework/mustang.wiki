@@ -1,7 +1,7 @@
 # Requirements
 
 - [PHP](https://www.php.net/) >= 8.1
-- [Composer 2](https://getcomposer.org/download/)
+- [Composer](https://getcomposer.org/download/) >= 2.0
 
 **PHP Extensions:**
 - OpenSSL PHP Extension
